@@ -2,15 +2,25 @@ Welcome to the ShaydySMP wiki!
 Here are some datapacks and plugin info!
 
 **{NON CRAFTABLE DATAPACKS}**
+
 AFK Display
+
 Double Shulker Shells
+
 Nether Portal Coords
+
 Player Graves (Crouch over grave to collect items)
+
 Player Head drops
+
 Multiplayer Sleep
+
 Vein Mining
+
 XP Storage(Crouch over E-Chest to store xp)
+
 Player Health Display
+
 Timber
 
 
