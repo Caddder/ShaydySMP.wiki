@@ -35,27 +35,30 @@ Coal to Ink
 
 ![](https://vanillatweaks.net/assets/resources/previews/craftingtweaks/1.15/coal%20to%20ink%20sacs%20v1.0.0.png?v1)
 
+
 Craftable Gravel
 
 ![](https://vanillatweaks.net/assets/resources/previews/craftingtweaks/1.15/craftable%20gravel%20v1.0.0.png?v1)
 
-Craftable Horse Armor and Saddles
 
-![](http://www.img4.9minecraft.net/img2/Craftable-Horse-Armour-and-Saddle-Mod-3.gif)
+Craftable Horse Armor, Saddle, and NameTag
 
-![](http://www.img5.9minecraft.net/img/Craftable%20Horse%20Armour%20and%20Saddle%20Recipes%201.png)
+![](https://i.imgur.com/ltu0rSb.png)
 
-Craftable Name Tags
+![](https://i.imgur.com/NTb1S2i.png)
 
-![](https://vanillatweaks.net/assets/resources/previews/craftingtweaks/1.15/craftable%20name%20tags%20v1.0.0.png?v1)
+![](https://i.imgur.com/2887iME.png)
 
-Craftable NothApple
+
+Craftable NotchApple
 
 ![](https://vanillatweaks.net/assets/resources/previews/craftingtweaks/1.15/craftable%20notch%20apples%20v1.0.0.png?v1)
+
 
 Wool to String
 
 ![](https://vanillatweaks.net/assets/resources/previews/craftingtweaks/1.15/wool%20to%20string%20v1.0.0.png?v1)
+
 
 Rotten Flesh to Leather
 
