@@ -1,6 +1,7 @@
 Welcome to the ShaydySMP wiki!
+Here are some datapacks and plugin info!
 
-{NON CRAFTABLE DATAPACKS}
+**{NON CRAFTABLE DATAPACKS}**
 AFK Display
 Double Shulker Shells
 Nether Portal Coords
@@ -13,7 +14,7 @@ Player Health Display
 Timber
 
 
-{CRAFTABLE DATAPACKS}
+**{CRAFTABLE DATAPACKS}**
 
 Charcoal Dye
 
